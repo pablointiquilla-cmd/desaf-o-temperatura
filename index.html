@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Transferencia de Calor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Simulador de Transferencia de Calor</h1>
+        <p class="description">Calcula la temperatura final de un objeto basándose en la Ley de Enfriamiento.</p>
+
+        <form id="heatForm" novalidate>
+            <div class="form-group">
+                <label for="tempInicial">Temperatura Inicial (T₀) en °C:</label>
+                <input type="number" id="tempInicial" step="any" placeholder="Ej. 120" required>
+            </div>
+
+            <div class="form-group">
+                <label for="tempEntorno">Temperatura del Entorno (Tₛ) en °C:</label>
+                <input type="number" id="tempEntorno" step="any" placeholder="Ej. 38" required>
+            </div>
+
+            <div class="form-group">
+                <label for="constanteK">Constante de Enfriamiento (k):</label>
+                <input type="number" id="constanteK" step="any" placeholder="Ej. 0.45" required>
+            </div>
+
+            <div class="form-group">
+                <label for="tiempo">Tiempo (t) en horas:</label>
+                <input type="number" id="tiempo" step="any" placeholder="Ej. 3" min="0" required>
+            </div>
+
+            <button type="button" id="btnCalcular">Calcular Temperatura</button>
+        </form>
+
+        <div id="resultadoContainer" class="result-box hidden">
+            <h2>Resultado del Cálculo</h2>
+            <p>La temperatura final estimada es: <strong id="tempFinal">-</strong> °C</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
